@@ -14,7 +14,7 @@ This project classifies airline customer tweets as **negative, neutral, or posit
 ## Files
 | File | Description |
 |---|---|
-| `Case_Study_1_Sentiment_Analysis.ipynb` | Full Colab notebook (Cells 1–8) |
+| `Sentiment_Analysis_for_Customer_Feedback.ipynb` | Full Colab notebook (Cells 1–8) |
 | `README.md` | This file |
 
 ## How to Run (Google Colab)
